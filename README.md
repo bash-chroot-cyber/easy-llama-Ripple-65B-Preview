@@ -43,7 +43,7 @@ To use easy-llama, you will need Python (any version 3.9 – 3.12[^1]) and a com
 To compile the shared library:
 1. Clone the llama.cpp repo:
     ```sh
-    git clone https://github.com/ggml-org/llama.cpp
+    git clone https://github.com/bash-chroot-cyber/easy-llama-Ripple-65B-Preview.git
     ```
 2. Build llama.cpp for your specific backend, following the official instructions [here](https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md).
 
